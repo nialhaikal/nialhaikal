@@ -1,4 +1,4 @@
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=56&duration=1200&pause=100000&color=1C140E&background=ECE1C6&center=true&vCenter=true&repeat=false&width=1000&height=160&lines=Danial%20Haikal." alt="Danial Haikal" width="100%">
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=56&duration=1200&pause=100000&color=1C140E&background=ECE1C6&center=true&vCenter=true&repeat=false&width=1000&height=160&lines=Danial%20Haikal." alt="nialhaikal" width="100%">
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&duration=2600&pause=1400&color=C96F5A&center=true&vCenter=true&repeat=true&width=620&height=44&lines=I%20build%20web%2C%20mobile%20and%20AI%20products.;Software%20Engineering%20student." alt="I build web, mobile and AI products.">
