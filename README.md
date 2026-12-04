@@ -1,10 +1,7 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:17110c,100:2c221a&height=200&section=header&animation=fadeIn&text=Danial%20Haikal.&fontColor=ece1c6&fontSize=64&fontAlign=50&fontAlignY=40&desc=SOFTWARE%20ENGINEERING%20%20%C2%B7%20%20UNIKL%20MIIT&descSize=14&descAlign=50&descAlignY=70">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ece1c6,100:d6c69f&height=200&section=header&animation=fadeIn&text=Danial%20Haikal.&fontColor=1c140e&fontSize=64&fontAlign=50&fontAlignY=40&desc=SOFTWARE%20ENGINEERING%20%20%C2%B7%20%20UNIKL%20MIIT&descSize=14&descAlign=50&descAlignY=70" alt="Danial Haikal: Software Engineering student, UniKL MIIT" width="100%">
-</picture>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=56&duration=1200&pause=100000&color=1C140E&background=ECE1C6&center=true&vCenter=true&repeat=false&width=1000&height=160&lines=Danial%20Haikal." alt="Danial Haikal" width="100%">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&duration=2600&pause=1400&color=C96F5A&center=true&vCenter=true&repeat=true&width=620&height=44&lines=I%20build%20web%2C%20mobile%20and%20AI%20products.;Software%20Engineering%20student%20%40%20UniKL%20MIIT.;Currently%20building%20LearnHub%2C%20my%20FYP." alt="I build web, mobile and AI products.">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&duration=2600&pause=1400&color=C96F5A&center=true&vCenter=true&repeat=true&width=620&height=44&lines=I%20build%20web%2C%20mobile%20and%20AI%20products.;Software%20Engineering%20student." alt="I build web, mobile and AI products.">
 </p>
 
 <p align="center">
@@ -14,9 +11,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=15&duration=900&pause=100000&color=C96F5A&center=false&vCenter=true&repeat=false&width=900&height=40&letterSpacing=5px&lines=%E2%96%A0%20%2001%20%20%E2%80%94%20%20ABOUT" alt="About">
 
-- Software Engineering student at **Universiti Kuala Lumpur (UniKL MIIT)**
+- **Software Engineering** student
 - I build across **web**, **Flutter mobile apps** and **machine learning**
-- Currently working on **LearnHub**, an AI-guided interactive coding platform (Final Year Project)
 
 <br>
 
@@ -64,7 +60,4 @@ Find me on [LinkedIn](https://www.linkedin.com/in/danial-haikal-125208346/) or s
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:17110c,100:2c221a&height=90&section=footer&animation=fadeIn">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ece1c6,100:d6c69f&height=90&section=footer&animation=fadeIn" alt="" width="100%">
-</picture>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=13&duration=1200&pause=100000&color=6B5847&background=ECE1C6&center=true&vCenter=true&repeat=false&width=1000&height=56&letterSpacing=5px&lines=SOFTWARE%20ENGINEERING%20STUDENT" alt="Software Engineering student" width="100%">
